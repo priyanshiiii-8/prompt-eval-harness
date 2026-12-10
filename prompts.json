@@ -1,0 +1,5 @@
+[
+  {"id": "summarize", "template": "Summarize the following text in one short sentence:\n\n{text}"},
+  {"id": "sentiment", "template": "Classify the sentiment of this review as exactly one word: positive, negative, or neutral.\n\nReview: {review}"},
+  {"id": "extract_email", "template": "Extract the email address from this text and reply with only the email:\n\n{text}"}
+]

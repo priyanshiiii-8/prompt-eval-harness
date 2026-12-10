@@ -1,0 +1,14 @@
+[
+  {"id": "sum_1", "prompt_id": "summarize",
+   "vars": {"text": "Python is a high-level programming language known for its readable syntax. It is widely used in web development, data science, and automation."},
+   "checks": {"contains_any": ["python"], "max_words": 30}},
+  {"id": "sent_pos", "prompt_id": "sentiment",
+   "vars": {"review": "Absolutely loved it, great quality and fast delivery!"},
+   "checks": {"contains_any": ["positive"], "not_contains": ["negative"], "max_words": 3}},
+  {"id": "sent_neg", "prompt_id": "sentiment",
+   "vars": {"review": "Terrible. It broke after one day and support ignored me."},
+   "checks": {"contains_any": ["negative"], "not_contains": ["positive"], "max_words": 3}},
+  {"id": "email_1", "prompt_id": "extract_email",
+   "vars": {"text": "Please contact our team at hello@example.com for details."},
+   "checks": {"contains_any": ["hello@example.com"], "regex": "^[\\w.+-]+@[\\w-]+\\.[\\w.]+$"}}
+]
